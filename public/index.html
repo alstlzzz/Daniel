@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Consultorio Daniel</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="./img/logo.png" alt="logo">
+    Consultorio Daniel
+  </div>
+  <ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="#cita">Agendar cita</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Tu sonrisa, nuestra prioridad</h1>
+</section>
+
+<section class="cita" id="cita">
+  <h2>Agenda tu cita</h2>
+
+  <div class="contenedor">
+  <div class="formulario">
+    <h2>Agendar Cita</h2>
+    <form id="formCita">
+      <input type="text" name="nombre" placeholder="Nombre completo" required>
+      <input type="email" name="correo" placeholder="Correo electrónico" required>
+      <input type="date" name="fecha" id="fecha" required>
+      <select name="servicio" required>
+        <option value="">Selecciona el tipo de consulta</option>
+        <option>Limpieza dental</option>
+        <option>Revisión general</option>
+        <option>Ortodoncia</option>
+        <option>Blanqueamiento</option>
+      </select>
+      <button type="submit">Agendar cita</button>
+    </form>
+    <p id="mensaje"></p>
+  </div>
+
+<div class="calendario">
+  <h2>Disponibilidad</h2>
+
+  <div class="cal-header">
+    <button id="prevMes">◀</button>
+    <h3 id="nombreMes"></h3>
+    <button id="nextMes">▶</button>
+  </div>
+
+  <div class="leyenda">
+    <span class="cuadro libre"></span> Día libre
+    <span class="cuadro ocupado"></span> Día ocupado
+  </div>
+
+  <div id="calendarGrid" class="calendar-grid"></div>
+</div>
+
+
+<script src="./js/form.js"></script>
+
+</body>
+</html>
